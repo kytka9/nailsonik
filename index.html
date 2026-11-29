@@ -32,7 +32,6 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <!-- CSS -->
   <link rel="stylesheet" href="./assets/css/style.css">
   <!-- Schema.org -->
@@ -89,7 +88,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#home">Domov</a></li>
         <li><a href="#services">Cenník</a></li>
-        <li><a href="#gallery">Galéria</a></li>
+        <li><a href="./assets/pages/gallery.html">Galéria</a></li>
         <li><a href="#about">Štúdio</a></li>
         <li><a href="#contact" class="btn-reserve">Rezervácia</a></li>
       </ul>
@@ -109,7 +108,7 @@
   <!-- Cenník Služieb -->
   <section id="services">
     <h2 class="section-title">Cenník Služieb</h2>
-    <p class="section-subtitle">Kompletný prehľad našich služieb a úprav</p>
+    <p class="section-subtitle">Kompletný prehľad služieb a úprav</p>
 
     <div class="pricelist-grid">
 
@@ -223,7 +222,7 @@
   </section>
 
   <!-- Galéria -->
-  <section id="gallery">
+  <!-- <section id="gallery">
     <h2 class="section-title">Ukážka Prác</h2>
     <p class="section-subtitle">Inšpirujte sa mojou tvorbou</p>
     <div class="info-item">
@@ -256,7 +255,7 @@
         </a>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <!-- O nás -->
   <section id="about">
@@ -276,49 +275,234 @@
   </section>
 
   <!-- Kontakt a Rezervácia -->
+  <!-- Kontakt a Rezervácia -->
   <section id="contact">
     <h2 class="section-title">Kontakt & Rezervácia</h2>
     <p class="section-subtitle">Rezervujte si svoj termín ešte dnes</p>
 
     <div class="contact-container">
+      <!-- Ľavý stĺpec: Kontaktné údaje -->
       <div class="contact-info">
-        <h3>Rezervácie...</h3>
-        <div class="info-item">
-          <strong><i class="fa-solid fa-phone"></i>&nbsp;Telefón:</strong>
-          <p>
-            <a href="tel:+421902327898">+421 902 327 898</a>
-          </p>
+
+        <div class="contact-group">
+          <h3>Rezervácie termínov</h3>
+          <div class="info-item">
+            <span class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <div>
+              <strong>Telefón / SMS</strong>
+              <p><a href="tel:+421902327898">+421 902 327 898</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+            </span>
+            <div>
+              <strong>Instagram DM</strong>
+              <p>
+                <a href="https://www.instagram.com/nailsonik.ke/" target="_blank" rel="noopener">
+                  @nailsonik.ke
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    style="vertical-align: middle; margin-left: 2px;">
+                    <path d="M15 3h6v6" />
+                    <path d="M10 14 21 3" />
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  </svg>
+                </a>
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="info-item">
-          <strong><i class="fa-brands fa-instagram"></i>&nbsp;Instagram:</strong>
-          <p><a href="https://www.instagram.com/nailsonik.ke/">nailsonik.ke&nbsp;<i
-                class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+
+        <div class="contact-group">
+          <h3>Kde nás nájdete?</h3>
+          <div class="info-item">
+            <span class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <div>
+              <strong>Adresa štúdia</strong>
+              <p>Klimkovičova 28, 040 23 Sídlisko KVP, Košice</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </span>
+            <div>
+              <strong>Otváracie hodiny</strong>
+              <p>Pondelok – Sobota: Na objednávku<br>Nedeľa: Zatvorené</p>
+            </div>
+          </div>
         </div>
-        <h3>Kde nás nájdete?</h3>
-        <div class="info-item">
-          <strong>Adresa:</strong>
-          <p>Klimkovičova 28, 040 23 Sídlisko KVP, Košice</p>
+
+        <div class="contact-group" style="margin-bottom: 0;">
+          <h3>Kontakt & Spolupráca</h3>
+          <div class="info-item" style="margin-bottom: 0;">
+            <span class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <div>
+              <strong>E-mail</strong>
+              <p><a href="mailto:nailsonik.ke@gmail.com">nailsonik.ke@gmail.com</a></p>
+            </div>
+          </div>
         </div>
-        <div class="info-item">
-          <strong>Otváracie hodiny:</strong>
-          <p>Pondelok - Sobota: Na objednávku<br>Nedeľa: Zatvorené</p>
+
+      </div>
+
+      <!-- Pravý stĺpec: Mapa (Desktop) / Tlačidlo do appky (Mobil) -->
+      <div class="contact-map-wrapper">
+
+        <!-- Zobrazí sa len na PC / tablete -->
+        <div class="desktop-map">
+          <iframe title="Mapa – Nechtové štúdio Nailsonik, Klimkovičova 28, Košice"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2632.585539412052!2d21.204727677671492!3d48.713402271313186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ee11cc2b05627%3A0x1f6ea455218b975c!2sNailsonik!5e0!3m2!1ssk!2ssk!4v1794947020759!5m2!1ssk!2ssk"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
         </div>
-        <h3>Kontakt / spolupráca <i class="fa-regular fa-face-smile"></i></h3>
-        <div class="info-item">
-          <strong><i class="fa-regular fa-envelope"></i>&nbsp;E-mail:</strong>
-          <p>
-            <a href="mailto:nailsonik.ke@gmail.com">nailsonik.ke@gmail.com</a>
-          </p>
+
+        <!-- Zobrazí sa len na mobile -->
+        <div class="mobile-map-card">
+          <div class="mobile-map-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+              <line x1="9" x2="9" y1="3" y2="18" />
+              <line x1="15" x2="15" y1="6" y2="21" />
+            </svg>
+          </div>
+          <h4>Navigovať do štúdia</h4>
+          <p>Klimkovičova 28, Košice</p>
+          <a href="https://maps.app.goo.gl/9J5eNf2pbzwbGp4V6" target="_blank" rel="noopener" class="cta-button map-btn">
+            Otvoriť mapy
+          </a>
         </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="faq-container">
+
+      <div class="faq-heading">
+        <h2 class="section-title">FAQ</h2>
+        <span class="section-subtitle">Často kladené otázky</span>
+      </div>
+
+      <div class="faq-list">
+
+        <details class="faq-item">
+          <summary>
+            Ako sa môžem objednať na termín?
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Objednať sa môžeš telefonicky, prostredníctvom SMS správy alebo cez Instagram.
+              Stačí mi napísať a spoločne si dohodneme termín, ktorý Ti bude vyhovovať.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            Ako často je potrebné chodiť na doplnenie nechtov?
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Ideálny interval na doplnenie je približne každé 3 týždne. Závisí však aj od rýchlosti
+              rastu tvojich prirodzených nechtov a ich aktuálneho stavu.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            Poškodia mi umelé nechty moje prirodzené nechty?
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Pri správnej aplikácii, odbornej práci a šetrnom odstránení materiálu sa tvoje prirodzené
+              nechty nepoškodia. Dôležitá je však aj následná starostlivosť a správne zaobchádzanie
+              s nechtami.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            Ako dlho trvá modelácia nechtov?
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Modelácia nechtov trvá približne 90 až 150 minút. Čas sa môže líšiť v závislosti od požadovanej dĺžky
+              nechtov, náročnosti modelácie a zvoleného dizajnu.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            Čo mám robiť, ak sa mi necht zlomí alebo odchlipne?
+            <span class="faq-icon"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Ak sa vyskytne akýkoľvek problém, určite ma kontaktuj. Pokúsime sa nájsť čo najvhodnejšie riešenie.</p>
+          </div>
+        </details>
+
       </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <p>&copy; 2026 Nailsonik. Všetky práva vyhradené.</p>
-    <p>Vytvoril <a href="https://github.com/kytka9" target="_blank">kytka9 <i
-          class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+    <div class="footer-contacts"
+      style="margin-bottom: 15px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+      <a href="tel:+421902327898" style="display: inline-flex; align-items: center; gap: 6px;">
+        +421 902 327 898
+      </a>
+      <a href="https://www.instagram.com/nailsonik.ke/" target="_blank"
+        style="display: inline-flex; align-items: center; gap: 6px;">
+        @nailsonik.ke
+      </a>
+    </div>
+
+    <p>&copy; 2026 Nailsonik</p>
+    
+    <p><a href="https://github.com/kytka9" target="_blank">WebByKytka9
+        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          style="vertical-align: middle;">
+          <path d="M15 3h6v6" />
+          <path d="M10 14 21 3" />
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </svg>
+      </a></p>
   </footer>
 
   <!-- JavaScript pre SPA Interaktivitu -->
